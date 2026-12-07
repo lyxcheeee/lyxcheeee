@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Karen Claire Gardon — welcome to my little corner of the internet"/>
+  <img src="./assets/header.svg" width="100%" alt="Karen Claire Gardon — welcome to my GitHub Profile"/>
 </p>
 
 <p align="center">
